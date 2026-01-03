@@ -22,8 +22,7 @@ System wykorzystuje **Wersjonowanie Semantyczne (SemVer 2.0.0)** w formacie `X.Y
 
 ### Procedura Podnoszenia Wersji
 1.  **Release Cycle:** Czas wydania nowej wersji jest **zmienny** i zależy od ukończenia funkcjonalności (Feature-driven development).
-2.  **Release Notes:** Każdemu wydaniu towarzyszy plik `CHANGELOG.md` w repozytorium, zawierający listę zmian dla deweloperów i administratorów.
-3.  **Wsteczna Kompatybilność:** Ze względu na charakter aplikacji (SPA), użytkownik końcowy zawsze otrzymuje najnowszą wersję po odświeżeniu przeglądarki.
+2.  **Wsteczna Kompatybilność:** Ze względu na charakter aplikacji (SPA), użytkownik końcowy zawsze otrzymuje najnowszą wersję po odświeżeniu przeglądarki.
     * *Ryzyko:* Struktura dokumentów w bazie danych Firestore.
     * *Zasada:* Przy dodawaniu nowych pól do bazy, kod frontendu musi obsługiwać ich brak w starych dokumentach (wartości domyślne), aby uniknąć błędów u użytkowników z "zcache'owaną" wersją aplikacji.
 
@@ -43,7 +42,7 @@ Wszystkie błędy i usterki są rejestrowane w systemie **GitHub Issues**. Każd
 | **Normalny** | Błąd UI, literówka, błąd nieblokujący pracy. | < 3 dni | Backlog |
 
 ### Kanały Zgłoszeniowe
-1.  **Dla Członków Zespołu:** Bezpośrednie zgłoszenie do Instruktora/Admina lub e-mail na adres techniczny (`support@folkbase.app` - alias).
+1.  **Dla Członków Zespołu:** Bezpośrednie zgłoszenie do Instruktora/Admina
 2.  **Dla Administratora:** Utworzenie zgłoszenia "Bug Report" w repozytorium GitHub.
 
 ### Procedura Naprawcza (Hotfix)
