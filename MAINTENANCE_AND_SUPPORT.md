@@ -1,4 +1,4 @@
-# 6. Utrzymanie, Rozwój i Monitorowanie Systemu
+# Utrzymanie, Rozwój i Monitorowanie Systemu
 
 Dokument opisuje zasady wersjonowania aplikacji FolkBase, procedury zgłaszania i naprawy błędów oraz strategię monitorowania wydajności w środowisku chmurowym.
 
