@@ -1,10 +1,5 @@
 # Dokumentacja Techniczna Systemu FolkBase
 
-**Wersja:** 1.0 (Code Freeze)  
-**Status:** Release Candidate  
-**Technologia:** React, TypeScript, Firebase
-
----
 
 ## 1. Architektura i Wymagania Środowiskowe
 
